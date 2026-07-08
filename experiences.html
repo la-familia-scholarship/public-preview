@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Experiences — La Familia Community Scholarship</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .archive-stack { display: grid; gap: 40px; margin-top: 48px; max-width: 720px; }
+  .archive-entry {
+    background: #fff;
+    border-radius: 14px;
+    padding: 26px 28px 30px;
+    box-shadow: var(--card-shadow);
+    position: relative;
+    border-top: 5px solid transparent;
+    border-image: var(--grad) 1;
+  }
+  .archive-entry:nth-child(odd) { transform: rotate(-0.7deg); }
+  .archive-entry:nth-child(even) { transform: rotate(0.6deg); }
+  .archive-entry::before {
+    content: "";
+    position: absolute; top: -13px; left: 50%; transform: translateX(-50%) rotate(2deg);
+    width: 84px; height: 22px;
+    background: rgba(245, 166, 35, 0.45);
+    border-radius: 3px;
+  }
+  .archive-entry h2 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 1.6rem; margin: 6px 0 10px; }
+  .archive-entry p { color: var(--text-soft); }
+  .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 18px; }
+  .gallery img, .gallery video { border-radius: 8px; aspect-ratio: 1 / 1; object-fit: cover; width: 100%; }
+  .gallery .wide { grid-column: span 2; aspect-ratio: 16 / 9; }
+  .gallery video { filter: sepia(0.28) contrast(0.96) saturate(0.9); }
+  @media (min-width: 700px) { .gallery { grid-template-columns: repeat(3, 1fr); } .gallery .wide { grid-column: span 3; } }
+</style>
+</head>
+<body>
+
+<nav class="topbar">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">La <span>Familia</span></a>
+    <a class="btn-give" href="give.html">Give</a>
+  </div>
+</nav>
+
+<section>
+  <div class="wrap">
+    <div class="narrow">
+      <p class="micro">The archive</p>
+      <h1 class="display" style="font-size: clamp(2.2rem, 7vw, 3.6rem);">Every dispatch, <em>kept</em>.</h1>
+      <p class="lede">The newest story is pinned to the front page. Everything before it lives here — the record of what this circle has done together.</p>
+    </div>
+
+    <div class="archive-stack">
+
+      <article class="archive-entry">
+        <span class="micro">Dispatch — July 2026</span>
+        <h2>Illinois State visit</h2>
+        <p>Campus tours, real questions, and a first look at what's next for the cohort. <em>(Full recap and photo set coming — placeholder images below.)</em></p>
+        <div class="gallery">
+          <img src="assets/committee-gym.jpg" alt="Scholars and mentors together at the gym">
+          <img src="assets/committee-street.jpg" alt="Committee members outside the gym">
+          <img src="assets/committee-night.jpg" alt="Committee members together in the evening">
+        </div>
+      </article>
+
+      <article class="archive-entry">
+        <span class="micro">Dispatch — from the vault</span>
+        <h2>Where it started</h2>
+        <p>Runs at the gym on the Northwest side, years before there was a name for any of this. The footage is rough because it's real.</p>
+        <div class="gallery">
+          <video class="wide" src="assets/court-archive.mp4" poster="assets/court-archive-poster.jpg" controls muted playsinline preload="metadata"></video>
+          <video src="assets/court-clip-2.mp4" controls muted playsinline preload="metadata"></video>
+          <video src="assets/court-clip-3.mp4" controls muted playsinline preload="metadata"></video>
+          <img src="assets/hero-mural.jpg" alt="The cohort and committee in front of the gym mural">
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>La Familia Community Scholarship · Chicago</span>
+    <span><a href="mailto:finance@lafamiliacommunity.com">finance@lafamiliacommunity.com</a></span>
+    <span>© 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>

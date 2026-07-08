@@ -1,31 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="robots" content="noindex, nofollow" />
-<title>La Familia Community Scholarship — Public Site (Draft)</title>
-<style>
-  body {
-    font-family: system-ui, -apple-system, sans-serif;
-    background: #F2EAD8;
-    color: #1F1611;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 100vh;
-    margin: 0;
-    padding: 28px;
-    text-align: center;
-  }
-  h1 { font-size: 22px; font-weight: 600; margin-bottom: 8px; }
-  p { color: rgba(31,22,17,0.6); font-size: 15px; }
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>La Familia Community Scholarship</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div>
-    <h1>Public site draft — under construction</h1>
-    <p>Committee preview only. Content coming soon.</p>
+
+<nav class="topbar">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">La <span>Familia</span></a>
+    <a class="btn-give" href="#give">Give</a>
   </div>
+</nav>
+
+<!-- ============ HERO + DISPATCH ============ -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="micro hero-kicker">Chicago, Northwest side · est. on a basketball court</p>
+      <h1 class="display hero-title">La Familia <span class="line2">Community<br>Scholarship</span></h1>
+      <p class="lede hero-lede">For more than a decade, a group of friends kept showing up — to the gym, to the games, to the moments that mattered. Now that circle is a scholarship.</p>
+      <div class="hero-actions">
+        <a class="btn-give" href="#give">Give →</a>
+        <a class="btn-ghost" href="#origin">Our story</a>
+      </div>
+
+      <!-- Dispatch: mobile placement -->
+      <aside class="dispatch dispatch-mobile" aria-label="Latest dispatch">
+        <span class="micro">Dispatch — July 2026</span>
+        <img src="assets/committee-gym.jpg" alt="Scholars and mentors together at the gym">
+        <h3>The scholars visited Illinois State</h3>
+        <p>Campus tours, real questions, and a first look at what's next.</p>
+        <a class="more" href="experiences.html">See more →</a>
+      </aside>
+    </div>
+
+    <div class="hero-photo-block">
+      <img class="hero-photo" src="assets/hero-mural.jpg" alt="The La Familia cohort and mentors in front of the lakefront mural at the gym">
+      <p class="hero-caption">The cohort and the committee, at the court where it all started.</p>
+
+      <!-- Dispatch: desktop placement, pinned over the photo -->
+      <aside class="dispatch dispatch-desktop" aria-hidden="true">
+        <span class="micro">Dispatch — July 2026</span>
+        <h3>The scholars visited Illinois State</h3>
+        <p>Campus tours, real questions, and a first look at what's next.</p>
+        <a class="more" href="experiences.html">See more →</a>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker" aria-label="Upcoming">
+  <div class="ticker-inner">
+    <span>Washington send-off — late July</span>
+    <span>Summer retreat — Mecan River Outfitters &amp; Lodge</span>
+    <span>Ballgame outing — date coming soon</span>
+    <span>Washington send-off — late July</span>
+    <span>Summer retreat — Mecan River Outfitters &amp; Lodge</span>
+    <span>Ballgame outing — date coming soon</span>
+  </div>
+</div>
+
+<!-- ============ ORIGIN ============ -->
+<section class="origin" id="origin">
+  <div class="wrap origin-grid">
+    <div class="reveal">
+      <p class="micro">The origin</p>
+      <h2 class="display">Before there was a committee, there was a <em>court</em>.</h2>
+      <p>What started as pickup runs on the Northwest side became something steadier: rides to games, help with applications, someone in the stands. The people never changed — <span class="names-line">Mario, Pedro, Munchie, Tony, Elliott, Justin, Rob, Ray, Rey, Jesus</span> — and neither did the habit of showing up.</p>
+      <br>
+      <p>In 2026 we gave the habit a name. La Familia Community Scholarship formalizes what this circle has done informally for over ten years: investing in young people from our own community, with our own hands.</p>
+    </div>
+    <figure class="archive-clip reveal">
+      <video src="assets/court-archive.mp4" poster="assets/court-archive-poster.jpg" muted loop playsinline autoplay preload="metadata"></video>
+      <figcaption>The court, back then.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="court-divider" aria-hidden="true">
+  <svg viewBox="0 0 340 90"><path d="M 20 90 A 150 150 0 0 1 320 90" fill="none" stroke="var(--court-line)" stroke-width="2"/><circle cx="170" cy="90" r="26" fill="none" stroke="var(--court-line)" stroke-width="2"/></svg>
+</div>
+
+<!-- ============ MISSION ============ -->
+<section id="mission">
+  <div class="wrap narrow reveal">
+    <p class="micro">The mission</p>
+    <h2 class="display">Scholarships, and the things money <em>can't</em> buy on its own.</h2>
+    <p>We fund scholarships and shared experiences for a founding cohort of young scholars from Chicago's Northwest side.</p>
+    <br>
+    <p>Scholarship support goes where it's needed — to families, to students, or directly to schools and vendors. Experiences — campus visits, retreats, send-offs — build the rest: belonging, expectation, and a room full of adults who know your name.</p>
+    <br>
+    <p>We operate on a friends-and-family model. Every dollar comes from people who know us, and every dollar is accounted for.</p>
+  </div>
+</section>
+
+<div class="court-divider" aria-hidden="true">
+  <svg viewBox="0 0 340 90"><path d="M 20 90 A 150 150 0 0 1 320 90" fill="none" stroke="var(--court-line)" stroke-width="2"/><circle cx="170" cy="90" r="26" fill="none" stroke="var(--court-line)" stroke-width="2"/></svg>
+</div>
+
+<!-- ============ EXPERIENCES ============ -->
+<section id="experiences">
+  <div class="wrap">
+    <div class="narrow reveal">
+      <p class="micro">The experiences</p>
+      <h2 class="display">What we've done, and what's <em>next</em>.</h2>
+      <p class="lede">Every dispatch lands here. The newest is pinned to the front page; the rest become the record.</p>
+    </div>
+
+    <div class="exp-grid">
+      <article class="exp-card reveal">
+        <span class="micro">July 2026</span>
+        <img src="assets/committee-gym.jpg" alt="Scholars and mentors at the gym">
+        <h3>Illinois State visit</h3>
+        <p>Campus tours, real questions, and a first look at what's next for the cohort. <em>(Full recap coming.)</em></p>
+      </article>
+      <article class="exp-card upcoming reveal">
+        <span class="micro">Late July · upcoming</span>
+        <h3>Washington send-off</h3>
+        <p>Our scholars head east; we send them off right. A dinner, a word from everyone, and a promise to keep showing up.</p>
+      </article>
+      <article class="exp-card upcoming reveal">
+        <span class="micro">Summer · upcoming</span>
+        <h3>Retreat at Mecan River</h3>
+        <p>Mecan River Outfitters &amp; Lodge. Water, woods, and time together away from the city.</p>
+      </article>
+    </div>
+
+    <div class="exp-cta reveal">
+      <a class="btn-ghost" href="experiences.html">See the full archive →</a>
+    </div>
+  </div>
+</section>
+
+<div class="court-divider" aria-hidden="true">
+  <svg viewBox="0 0 340 90"><path d="M 20 90 A 150 150 0 0 1 320 90" fill="none" stroke="var(--court-line)" stroke-width="2"/><circle cx="170" cy="90" r="26" fill="none" stroke="var(--court-line)" stroke-width="2"/></svg>
+</div>
+
+<!-- ============ RIGOR ============ -->
+<section class="rigor" id="rigor">
+  <div class="wrap">
+    <div class="narrow reveal">
+      <p class="micro">The rigor</p>
+      <h2 class="display">Good intentions deserve good <em>structure</em>.</h2>
+    </div>
+
+    <div class="rigor-points">
+      <div class="rigor-point reveal">
+        <span class="micro">Governance</span>
+        <p>A ten-member committee, chaired by Mario Ramos, governs every decision — from disbursements to the calendar.</p>
+      </div>
+      <div class="rigor-point reveal">
+        <span class="micro">Legal posture</span>
+        <p>La Familia Community Scholarship operates as an LLC in its founding year, with a defined path toward nonprofit status.</p>
+      </div>
+      <div class="rigor-point reveal">
+        <span class="micro">Scholar safety</span>
+        <p>Two-adult supervision is standing policy for all scholar activities. No exceptions.</p>
+      </div>
+      <div class="rigor-point reveal">
+        <span class="micro">Money handling</span>
+        <p>Contributions flow to a dedicated organizational account, and disbursements run through three documented channels — to families, to students, or directly to vendors.</p>
+      </div>
+    </div>
+
+    <div class="honesty reveal">
+      <p>We are not yet a 501(c)(3), and we won't pretend otherwise: contributions today are <b>not tax-deductible</b>. They are, however, tracked, reported to our community, and spent on exactly what we say.</p>
+    </div>
+
+    <div class="committee reveal">
+      <p class="micro">The committee</p>
+      <p class="committee-names">
+        <b>Mario Ramos</b>, Chair<span class="sep">·</span>Pedro Rosa<span class="sep">·</span>Munchie<span class="sep">·</span>Tony<span class="sep">·</span>Elliott<span class="sep">·</span>Justin<span class="sep">·</span>Rob<span class="sep">·</span>Ray<span class="sep">·</span>Rey<span class="sep">·</span>Jesus
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GIVE ============ -->
+<section class="give" id="give">
+  <div class="wrap give-inner reveal">
+    <p class="micro">Give</p>
+    <h2 class="display">Every contribution goes to the <em>cohort</em>.</h2>
+    <p class="lede">Scholarships, experiences, and the costs of running them well.</p>
+
+    <div class="qr-card">
+      <img src="assets/zelle-qr.jpg" alt="Zelle QR code — scan in your banking app to pay La Familia">
+    </div>
+    <p>Scan with your banking app, or send via Zelle to</p>
+    <p class="zelle-handle">finance@lafamiliacommunity.com</p>
+    <p class="give-note">Contributions are not tax-deductible at this time. Questions? Write to us at the same address.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>La Familia Community Scholarship · Chicago</span>
+    <span><a href="mailto:finance@lafamiliacommunity.com">finance@lafamiliacommunity.com</a></span>
+    <span>© 2026</span>
+  </div>
+</footer>
+
+<script>
+// scroll reveal — progressive: content is visible by default, animation only if supported
+if ('IntersectionObserver' in window) {
+  document.body.classList.add('has-io');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+}
+
+// respect reduced motion: stop archival autoplay
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.setAttribute('controls',''); });
+}
+</script>
+
 </body>
 </html>
